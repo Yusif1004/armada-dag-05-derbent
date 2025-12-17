@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Armada — интернет‑магазин</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+<header class="header">
+    <div class="container header__top">
+        <div class="logo">Armada</div>
+        <nav class="nav">
+            <a href="#catalog">Каталог</a>
+            <a href="#hits">Хиты продаж</a>
+            <a href="#about">О компании</a>
+            <a href="#delivery">Доставка</a>
+            <a href="#contacts">Контакты</a>
+        </nav>
+        <div class="header__contacts">
+            <a class="header__phone" href="tel:+79990000000">+7 (999) 000‑00‑00</a>
+            <button class="button button--outline">Заказать звонок</button>
+        </div>
+    </div>
+
+    <div class="container hero">
+        <div class="hero__content">
+            <h1>Armada — всё, что нужно для вашего магазина</h1>
+            <p class="hero__subtitle">
+                Современный ассортимент, быстрые отгрузки и персональный сервис.
+                Работаем по всей России и СНГ.
+            </p>
+            <div class="hero__actions">
+                <a href="#catalog" class="button button--primary">Перейти в каталог</a>
+                <a href="#about" class="button button--ghost">Подробнее о компании</a>
+            </div>
+            <ul class="hero__benefits">
+                <li>Более 5 000 товаров на складе</li>
+                <li>Отгрузка в день заказа</li>
+                <li>Персональные условия для оптовых клиентов</li>
+            </ul>
+        </div>
+        <div class="hero__image">
+            <div class="hero__badge">Новинки сезона</div>
+            <div class="hero__mockup">
+                <span>Каталог Armada</span>
+            </div>
+        </div>
+    </div>
+</header>
+
+<main>
+    <section class="section" id="catalog">
+        <div class="container">
+            <div class="section__header">
+                <h2>Категории каталога</h2>
+                <p>Подберите нужные позиции по основным направлениям ассортимента.</p>
+            </div>
+            <div class="grid grid--categories">
+                <article class="card card--category">
+                    <h3>Хиты продаж</h3>
+                    <p>Самые востребованные позиции с оптимальной маржинальностью.</p>
+                    <a href="#hits" class="card__link">Смотреть хиты</a>
+                </article>
+                <article class="card card--category">
+                    <h3>Новинки</h3>
+                    <p>Актуальные коллекции этого сезона с современным дизайном.</p>
+                    <a href="#catalog" class="card__link">Открыть каталог</a>
+                </article>
+                <article class="card card--category">
+                    <h3>Для розницы</h3>
+                    <p>Решения для небольших магазинов и интернет‑площадок.</p>
+                    <a href="#contacts" class="card__link">Получить условия</a>
+                </article>
+                <article class="card card--category">
+                    <h3>Для опта</h3>
+                    <p>Гибкая система скидок и сопровождение личным менеджером.</p>
+                    <a href="#contacts" class="card__link">Запросить прайс</a>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="section section--alt" id="hits">
+        <div class="container">
+            <div class="section__header">
+                <h2>Хиты продаж Armada</h2>
+                <p>Подборка популярных товаров, которые чаще всего выбирают наши клиенты.</p>
+            </div>
+            <div class="grid grid--products">
+                <article class="card card--product">
+                    <div class="card__image card__image--placeholder">Товар 1</div>
+                    <h3 class="card__title">Название товара 1</h3>
+                    <p class="card__meta">Артикул: ARM‑001</p>
+                    <div class="card__footer">
+                        <div class="card__price">от 1 290 ₽</div>
+                        <button class="button button--primary button--small">В корзину</button>
+                    </div>
+                </article>
+                <article class="card card--product">
+                    <div class="card__image card__image--placeholder">Товар 2</div>
+                    <h3 class="card__title">Название товара 2</h3>
+                    <p class="card__meta">Артикул: ARM‑002</p>
+                    <div class="card__footer">
+                        <div class="card__price">от 2 490 ₽</div>
+                        <button class="button button--primary button--small">В корзину</button>
+                    </div>
+                </article>
+                <article class="card card--product">
+                    <div class="card__image card__image--placeholder">Товар 3</div>
+                    <h3 class="card__title">Название товара 3</h3>
+                    <p class="card__meta">Артикул: ARM‑003</p>
+                    <div class="card__footer">
+                        <div class="card__price">от 990 ₽</div>
+                        <button class="button button--primary button--small">В корзину</button>
+                    </div>
+                </article>
+                <article class="card card--product">
+                    <div class="card__image card__image--placeholder">Товар 4</div>
+                    <h3 class="card__title">Название товара 4</h3>
+                    <p class="card__meta">Артикул: ARM‑004</p>
+                    <div class="card__footer">
+                        <div class="card__price">от 1 790 ₽</div>
+                        <button class="button button--primary button--small">В корзину</button>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="about">
+        <div class="container">
+            <div class="section__header">
+                <h2>Armada — надёжный партнёр для вашего бизнеса</h2>
+                <p>Мы помогаем строить устойчивые продажи и развивать долгосрочные отношения с клиентами.</p>
+            </div>
+            <div class="grid grid--advantages">
+                <article class="card card--advantage">
+                    <h3>Складская программа</h3>
+                    <p>Поддерживаем постоянные остатки по основным позициям, чтобы вы не теряли продажи.</p>
+                </article>
+                <article class="card card--advantage">
+                    <h3>Персональный подход</h3>
+                    <p>Менеджер подбирает решения под ваш формат бизнеса и регион.</p>
+                </article>
+                <article class="card card--advantage">
+                    <h3>Простая логистика</h3>
+                    <p>Работаем с ключевыми транспортными компаниями, доставляем по всей стране.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="section section--alt" id="delivery">
+        <div class="container">
+            <div class="section__header">
+                <h2>Доставка и оплата</h2>
+                <p>Гибкие условия под разные форматы партнёрства.</p>
+            </div>
+            <div class="grid grid--two-cols">
+                <div>
+                    <h3>Доставка</h3>
+                    <ul class="list">
+                        <li>Отгрузка в день оплаты при наличии товара на складе.</li>
+                        <li>Работа с основными транспортными компаниями.</li>
+                        <li>Самовывоз с нашего склада по предварительной договорённости.</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Оплата</h3>
+                    <ul class="list">
+                        <li>Безналичный расчёт по счёту.</li>
+                        <li>Отсрочка платежа для постоянных клиентов.</li>
+                        <li>Индивидуальные условия для крупных оптовых закупок.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section section--newsletter">
+        <div class="container newsletter">
+            <div>
+                <h2>Подпишитесь на обновления Armada</h2>
+                <p>Будьте в курсе новинок, спецпредложений и сезонных акций.</p>
+            </div>
+            <form class="newsletter__form" onsubmit="return false;">
+                <input type="email" placeholder="Ваш e‑mail" required>
+                <button class="button button--primary" type="submit">Подписаться</button>
+            </form>
+        </div>
+    </section>
+</main>
+
+<footer class="footer" id="contacts">
+    <div class="container footer__inner">
+        <div class="footer__brand">
+            <div class="logo logo--footer">Armada</div>
+            <p>Интернет‑магазин для вашего бизнеса. © 2025</p>
+        </div>
+        <div class="footer__block">
+            <h4>Контакты</h4>
+            <p>Телефон: <a href="tel:+79990000000">+7 (999) 000‑00‑00</a></p>
+            <p>E‑mail: <a href="mailto:info@armada.ru">info@armada.ru</a></p>
+        </div>
+        <div class="footer__block">
+            <h4>Адрес</h4>
+            <p>г. Москва, ул. Примерная, д. 1</p>
+            <p>Пн–Пт с 10:00 до 19:00</p>
+        </div>
+    </div>
+</footer>
+</body>
+</html>
